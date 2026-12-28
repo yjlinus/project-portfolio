@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Mac
+.DS_Store
+
+# Virtual environments
+venv/
+.venv/
+
+# API keys and credentials
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+*secrets*.json
+
+# Datasets
+*.csv
+*.xlsx
+*.zip
+data/
+
+# Trained models
+*.pt
+*.pth
+*.h5
+*.keras
+*.pkl
+*.joblib
