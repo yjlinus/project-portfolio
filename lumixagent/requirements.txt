@@ -1,0 +1,4 @@
+jupyterlab
+Pillow==11.3.0
+gradio==6.34.0
+google-genai==3.12.0

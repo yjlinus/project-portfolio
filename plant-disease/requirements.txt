@@ -1,0 +1,16 @@
+# Python 3.12. Use a fresh environment for this notebook.
+jupyterlab
+tensorflow==2.20.0
+keras==3.16.0
+torch==2.8.0
+torchvision==0.23.0
+ultralytics==8.4.264
+opencv-python==4.11.0.86
+numpy==2.3.5
+scipy==1.17.0
+scikit-learn==1.8.0
+matplotlib==3.10.8
+seaborn==0.13.2
+PyYAML==6.0.3
+Pillow==11.3.0
+tqdm==4.70.2
