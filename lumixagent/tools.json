@@ -1,0 +1,256 @@
+[
+  {
+    "type": "function",
+    "name": "convert_to_grayscale",
+    "description": "Convert the photo to black and white.",
+    "parameters": {
+      "type": "object",
+      "properties": {},
+      "required": []
+    }
+  },
+  {
+    "type": "function",
+    "name": "adjust_brightness",
+    "description": "Make the photo brighter or darker. factor 1.0 means unchanged; range 0.3 to 2.0.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "factor": {
+          "type": "number",
+          "description": "Brightness multiplier from 0.3 to 2.0."
+        }
+      },
+      "required": [
+        "factor"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "adjust_contrast",
+    "description": "Change the difference between light and dark. factor 1.0 unchanged; range 0.5 to 2.0.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "factor": {
+          "type": "number",
+          "description": "Contrast multiplier from 0.5 to 2.0."
+        }
+      },
+      "required": [
+        "factor"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "adjust_saturation",
+    "description": "Make colours stronger or more muted. factor 1.0 unchanged; range 0.0 to 2.0.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "factor": {
+          "type": "number",
+          "description": "Colour saturation multiplier from 0.0 to 2.0."
+        }
+      },
+      "required": [
+        "factor"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "sharpen_photo",
+    "description": "Make image details sharper or softer. factor 1.0 unchanged; range 0.5 to 3.0.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "factor": {
+          "type": "number",
+          "description": "Sharpness multiplier from 0.5 to 3.0."
+        }
+      },
+      "required": [
+        "factor"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "blur_photo",
+    "description": "Apply a blur to the whole photo, not just the background. radius range 1 to 15.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "radius": {
+          "type": "number",
+          "description": "Blur radius from 1 to 15."
+        }
+      },
+      "required": [
+        "radius"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "crop_to_square",
+    "description": "Center-crop the photo to a square.",
+    "parameters": {
+      "type": "object",
+      "properties": {},
+      "required": []
+    }
+  },
+  {
+    "type": "function",
+    "name": "crop_for_social",
+    "description": "Center-crop for a social-media format.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "format_name": {
+          "type": "string",
+          "enum": [
+            "instagram_square",
+            "profile_square",
+            "portrait_4_5",
+            "story_9_16",
+            "landscape_16_9"
+          ],
+          "description": "Target format."
+        }
+      },
+      "required": [
+        "format_name"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "rotate_photo",
+    "description": "Rotate clockwise by 90, 180, or 270 degrees.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "degrees": {
+          "type": "integer",
+          "enum": [
+            90,
+            180,
+            270
+          ],
+          "description": "Clockwise rotation angle."
+        }
+      },
+      "required": [
+        "degrees"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "flip_photo",
+    "description": "Flip the photo horizontally or vertically.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "direction": {
+          "type": "string",
+          "enum": [
+            "horizontal",
+            "vertical"
+          ],
+          "description": "Direction of flip."
+        }
+      },
+      "required": [
+        "direction"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "apply_filter",
+    "description": "Apply a predefined colour/look filter.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "filter_name": {
+          "type": "string",
+          "enum": [
+            "warm",
+            "vintage",
+            "cinematic",
+            "vivid",
+            "cool",
+            "sepia",
+            "soft"
+          ],
+          "description": "Look preset to apply."
+        }
+      },
+      "required": [
+        "filter_name"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "auto_enhance",
+    "description": "Automatically improve contrast, colour, and sharpness with modest adjustments.",
+    "parameters": {
+      "type": "object",
+      "properties": {},
+      "required": []
+    }
+  },
+  {
+    "type": "function",
+    "name": "add_border",
+    "description": "Add a solid border around the photo.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "size": {
+          "type": "integer",
+          "description": "Border width from 2 to 100 pixels."
+        },
+        "color": {
+          "type": "string",
+          "enum": [
+            "white",
+            "black",
+            "gold",
+            "blue",
+            "red"
+          ],
+          "description": "Border color."
+        }
+      },
+      "required": [
+        "size",
+        "color"
+      ]
+    }
+  },
+  {
+    "type": "function",
+    "name": "resize_to_fit",
+    "description": "Resize the photo to fit within a square max-side limit while preserving aspect ratio.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "max_side": {
+          "type": "integer",
+          "description": "Maximum width or height from 256 to 2048 pixels."
+        }
+      },
+      "required": [
+        "max_side"
+      ]
+    }
+  }
+]
